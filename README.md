@@ -4,7 +4,7 @@
 
 作者 / Author：He Fangsheng (贺方升 / 贺去病; also known as Dosen)· [hequbing.com](https://www.hequbing.com)
 
-本项目的官网卡片：[Harness Doctor](https://www.hequbing.com/#p-harness-doctor)
+本项目在官网的专页：[Harness Doctor](https://www.hequbing.com/projects/harness-doctor)
 
 [![npm version](https://img.shields.io/npm/v/harness-doctor)](https://www.npmjs.com/package/harness-doctor)
 [![skills.sh](https://skills.sh/b/dongsheng123132/harness-doctor)](https://skills.sh/dongsheng123132/harness-doctor/harness-doctor)
@@ -167,4 +167,3 @@ MIT。Harness Doctor 不是 DeepSeek、Anthropic、OpenAI 或 OpenClaw 的官方
 - [U-DSH 便携版](https://github.com/dongsheng123132/u-dsh-deepseek-harness-portable): 解压即用、免安装的 DeepSeek Harness：Windows 与 macOS 同一支盘，会话与配置跟着文件夹走，不写系统盘；内置设备钱包额度，首次启动不需要自己配 Key。
 - [AI 优化大师](https://github.com/dongsheng123132/ai-optimize-master): 审计同时安装的多个 AI 工具的技能目录：同名重复、断链引用、过期配置。只读扫描、改动可回滚。
 
-全部项目见[官网项目索引](https://www.hequbing.com/#p-harness-doctor)。
