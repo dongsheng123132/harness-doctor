@@ -7,7 +7,15 @@
 [![npm version](https://img.shields.io/npm/v/harness-doctor)](https://www.npmjs.com/package/harness-doctor)
 [![skills.sh](https://skills.sh/b/dongsheng123132/harness-doctor)](https://skills.sh/dongsheng123132/harness-doctor/harness-doctor)
 
-`harness-doctor` 是一个零依赖、只读优先的 AI Agent Harness 体检工具。目前检查：
+## 什么时候需要它
+
+AI 编程工具突然跑不起来了：`codex` 找不到、`claude` 版本不对、装了三个 Node 不知道在用哪个、PATH 里躺着两份同名命令、某个端口被占。这些故障有一个共同点——**它们都发生在你看到报错之前**。
+
+`harness-doctor` 在报错之前先做一遍体检：把这些事实列出来，让你知道是环境的问题还是工具的问题。
+
+## 它做什么
+
+零依赖、只读优先的 AI Agent Harness 体检工具。目前检查：
 
 - DeepSeek Harness (`dsh`)
 - Claude Code
